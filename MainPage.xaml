@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppMeuIMC.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+
+            <Label Text="Insira seu peso: "/>
+            <Entry x:Name="txt_peso" Placeholder="Peso (KG)"/>
+
+            <Label Text="Insira sua altura: "/>
+            <Entry x:Name="txt_altura" Placeholder="Altura (M)"/>
+
+            <Button Text="Calcular!" Clicked="Button_Clicked" />
+
+            <Image
+                Source="dotnet_bot.png"
+                HeightRequest="185"
+                Aspect="AspectFit"
+                SemanticProperties.Description="dot net bot in a hovercraft number nine" />
+
+            <Label
+                Text="Calculador de IMC (Índice de Massa Corporal)"
+                Style="{StaticResource Headline}"
+                SemanticProperties.HeadingLevel="Level1" />
+
+            <Label
+                Text="IMC = peso / (altura x altura) "
+                Style="{StaticResource SubHeadline}"
+                SemanticProperties.HeadingLevel="Level2"
+                SemanticProperties.Description="PLACEHOLDER "/>
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
